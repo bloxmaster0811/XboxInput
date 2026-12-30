@@ -15,6 +15,9 @@ Full Xbox 360 Controller functionality with rumble.
 
 Multiple controllers up to 4 connected are supported! Please report any problems to the issues page!
 
+This repository has been archived by me as I feel this plugin has achieved what I set out to do when creating this and can no longer contribute to its development.
+Anyone is free to fork the plugin and contribute to that with extra features as per the GPL-3.0 license.
+
 ## Installation
 Copy to the Hard drive or any other location to be added from within Dashlaunch or installed manually via the launch.ini
 
